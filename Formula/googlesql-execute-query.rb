@@ -1,21 +1,21 @@
 class GooglesqlExecuteQuery < Formula
   desc "Run SQL queries with the GoogleSQL reference implementation"
   homepage "https://github.com/google/googlesql"
-  version "2026.11.3"
+  version "2026.12.1"
   license "Apache-2.0"
 
   # Upstream only ships an arm64 binary for macOS and an x86_64 one for Linux.
   on_macos do
     on_arm do
-      url "https://github.com/google/googlesql/releases/download/2026.11.3/execute_query_macos"
-      sha256 "6c128a273bb3280eba13dc78b38dcc1b155de3ff591ec8dbfc308fa6530f6b99"
+      url "https://github.com/google/googlesql/releases/download/2026.12.1/execute_query_macos"
+      sha256 "8128b3a1c346c6acbf7fe7e3bd8b6d14c4cc62f966f7340b4138dbba26dc40a8"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/google/googlesql/releases/download/2026.11.3/execute_query_linux"
-      sha256 "009d2b30ccc2bbd5abb0647be7d480f2885e131581c934e1e1982332a91c2cfd"
+      url "https://github.com/google/googlesql/releases/download/2026.12.1/execute_query_linux"
+      sha256 "1f0b770667c5db4fde700ade06a31a290f3d5ef1224b25256776e08f2ac0ebaf"
     end
   end
 
